@@ -1,8 +1,44 @@
 {
-  "name": "abi2human-readable",
-  "module": "index.ts",
+  "name": "abi2human",
+  "version": "1.0.0",
+  "description": "Convert Ethereum ABI to human-readable format",
+  "main": "./lib/index.ts",
+  "module": "./lib/index.ts",
   "type": "module",
-  "private": true,
+  "bin": {
+    "abi2human": "./bin/cli.ts"
+  },
+  "scripts": {
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage",
+    "build": "bun build ./bin/cli.ts --compile --outfile abi2human"
+  },
+  "files": [
+    "lib/",
+    "bin/"
+  ],
+  "keywords": [
+    "ethereum",
+    "abi",
+    "solidity",
+    "converter",
+    "cli",
+    "ai-agents",
+    "token-optimization",
+    "smart-contracts",
+    "web3"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/abi2human.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/abi2human/issues"
+  },
+  "homepage": "https://github.com/yourusername/abi2human#readme",
   "devDependencies": {
     "@types/bun": "latest"
   },
